@@ -88,7 +88,7 @@ a{{color:var(--accent)}}ul{{margin:8px 0 0;padding-left:20px}}li{{margin:5px 0}}
 </style></head><body><div class="wrap">
 <p class="kicker">poidh #1520 · independent audit · 2026-11-29</p>
 <h1>The missing strata in RatLab's <em>0.165 / 0.242</em></h1>
-<p class="lede">The DEVICE-FINAL headline is a pooled number. The ruler's own data card says the eight multi-turn items and the nineteen time-sensitive items are reported separately as well as inside U. They are not. Recomputing them from the four public judgment files shows a <strong>nearly 2× gap</strong> that the pooled number hides — and the below-0.50 verdict survives every stratum.</p>
+<p class="lede">The DEVICE-FINAL headline is a pooled number. The ruler's own data card says the eight multi-turn items and the time-sensitive items are reported separately as well as inside U (19 of 75; 18 in the 71-item headline). They are not. Recomputing them from the four public judgment files shows a <strong>nearly 2× gap</strong> that the pooled number hides — and the below-0.50 verdict survives every stratum.</p>
 <div class="meta"><span>public data only</span><span>no judge calls</span><span>4 judgment files · 71 items · 2 seeds · 2 families</span><span>repro: <code>python3 repro.py</code></span></div>
 
 <div class="grid">
